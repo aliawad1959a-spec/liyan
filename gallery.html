@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery - Golden Paw</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🐾</div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Golden Paw</span>
+          <span class="nav-logo-tagline">Luxury Dog Hotel & Training</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-right">
+        <span class="nav-phone">📞 <span>(800) 555-4887</span></span>
+        <a href="booking.html" class="btn btn-primary">Book Now</a>
+      </div>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Facilities Gallery</h1>
+      <p>Take a virtual tour of Golden Paw's luxury facilities</p>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE GALLERY -->
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title">Explore Our Facilities</h2>
+
+      <!-- Image with Hotspots -->
+      <div style="margin: 40px 0;">
+        <h3 style="margin-bottom: 20px;">Dog Suites - Click on the hotspots to learn more</h3>
+        <div class="image-hotspot-container">
+          <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&q=80" alt="Dog Suite" style="width: 100%; border-radius: var(--radius);" />
+          
+          <!-- Hotspot 1 -->
+          <div class="hotspot" style="left: 20%; top: 30%; cursor: pointer;" onclick="openModal('hotspot1')">
+            <span>ℹ️</span>
+          </div>
+          
+          <!-- Hotspot 2 -->
+          <div class="hotspot" style="left: 60%; top: 50%; cursor: pointer;" onclick="openModal('hotspot2')">
+            <span>ℹ️</span>
+          </div>
+          
+          <!-- Hotspot 3 -->
+          <div class="hotspot" style="left: 80%; top: 25%; cursor: pointer;" onclick="openModal('hotspot3')">
+            <span>ℹ️</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 40px 0;">
+        <div style="border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition); cursor: pointer;" onclick="openModal('galleryModal1')">
+          <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&q=80" alt="Training Area" style="width: 100%; height: 250px; object-fit: cover;" />
+          <div style="padding: 16px; background: var(--white);">
+            <h4 style="margin: 0;">Training Area</h4>
+            <p style="color: var(--text-gray); font-size: 0.9rem; margin: 8px 0 0 0;">Professional training facilities</p>
+          </div>
+        </div>
+
+        <div style="border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition); cursor: pointer;" onclick="openModal('galleryModal2')">
+          <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?w=400&q=80" alt="Play Area" style="width: 100%; height: 250px; object-fit: cover;" />
+          <div style="padding: 16px; background: var(--white);">
+            <h4 style="margin: 0;">Play Area</h4>
+            <p style="color: var(--text-gray); font-size: 0.9rem; margin: 8px 0 0 0;">Spacious outdoor play grounds</p>
+          </div>
+        </div>
+
+        <div style="border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: var(--transition); cursor: pointer;" onclick="openModal('galleryModal3')">
+          <img src="https://images.unsplash.com/photo-1552053831-71594a27c62d?w=400&q=80" alt="Grooming Suite" style="width: 100%; height: 250px; object-fit: cover;" />
+          <div style="padding: 16px; background: var(--white);">
+            <h4 style="margin: 0;">Grooming Suite</h4>
+            <p style="color: var(--text-gray); font-size: 0.9rem; margin: 8px 0 0 0;">State-of-the-art grooming facilities</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video Section -->
+      <div style="margin: 40px 0;">
+        <h3 style="margin-bottom: 20px;">Virtual Tour Video</h3>
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- Audio Guide -->
+      <div style="margin: 40px 0;">
+        <h3 style="margin-bottom: 20px;">Audio Guide</h3>
+        <div class="audio-player">
+          <span>🎙️</span>
+          <audio controls style="flex: 1;">
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+          <button class="accessibility-btn" data-speak="Welcome to Golden Paw's audio guide. Our luxury facilities include climate-controlled suites, professional training areas, and state-of-the-art grooming facilities.">🔊 Speak</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOTSPOT MODALS -->
+  <div id="hotspot1" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <h2>Climate-Controlled Suites</h2>
+      <p>Our luxury suites feature individual climate control, premium bedding, and 24/7 monitoring. Each suite is designed for maximum comfort and safety.</p>
+      <button class="btn btn-primary" style="margin-top: 16px;">Learn More</button>
+    </div>
+  </div>
+
+  <div id="hotspot2" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <h2>Play & Exercise Area</h2>
+      <p>Our spacious outdoor play areas are designed for safe, supervised exercise. Dogs enjoy socialization with other dogs in a secure environment.</p>
+      <button class="btn btn-primary" style="margin-top: 16px;">Learn More</button>
+    </div>
+  </div>
+
+  <div id="hotspot3" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <h2>Professional Training Ring</h2>
+      <p>Our certified trainers use state-of-the-art facilities for obedience training, behavioral modification, and confidence building.</p>
+      <button class="btn btn-primary" style="margin-top: 16px;">Learn More</button>
+    </div>
+  </div>
+
+  <!-- GALLERY MODALS -->
+  <div id="galleryModal1" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&q=80" style="width: 100%; border-radius: var(--radius); margin-bottom: 16px;" />
+      <h2>Professional Training Area</h2>
+      <p>Our training facilities are equipped with the latest equipment and designed by certified trainers. We offer customized programs for all skill levels.</p>
+    </div>
+  </div>
+
+  <div id="galleryModal2" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?w=600&q=80" style="width: 100%; border-radius: var(--radius); margin-bottom: 16px;" />
+      <h2>Spacious Play Grounds</h2>
+      <p>Our outdoor play areas provide safe, supervised exercise for all dogs. We ensure proper socialization and playtime throughout the day.</p>
+    </div>
+  </div>
+
+  <div id="galleryModal3" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <img src="https://images.unsplash.com/photo-1552053831-71594a27c62d?w=600&q=80" style="width: 100%; border-radius: var(--radius); margin-bottom: 16px;" />
+      <h2>Luxury Grooming Suite</h2>
+      <p>Our grooming facilities feature premium products and experienced groomers. We offer spa treatments, nail care, and full grooming services.</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Golden Paw</h4>
+          <p>Luxury dog boarding and training since 2026.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>📍 Beverly Hills, CA<br />📞 (800) 555-4887<br />📧 info@goldenpaw.com</p>
+        </div>
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <p>🐾 Instagram | Facebook | Twitter</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Golden Paw. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
